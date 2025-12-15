@@ -1,0 +1,5 @@
+{
+  "name": "AI Headshot Pro",
+  "description": "Transform casual selfies into professional headshots using Gemini 2.5 Flash Image. Upload, choose a style, or use text prompts to refine your look.",
+  "requestFramePermissions": []
+}
